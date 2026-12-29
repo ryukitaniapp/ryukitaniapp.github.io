@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="請求まえのサポート。工事の登録から請求書の照合、購入の復元、機種変更まで。解決しないときはメールでお問い合わせください。">
+<meta name="theme-color" content="#06463d">
+<title>請求まえ｜サポート</title>
+<link rel="canonical" href="https://ryukitaniapp.github.io/seikyumae/support/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2236%22%20height%3D%2236%22%20aria-hidden%3D%22true%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2306463D%22%2F%3E%3Cpath%20fill%3D%22white%22%20d%3D%22M17%2011h20l10%2010v28H17Z%22%2F%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%2306463D%22%20stroke-linecap%3D%22round%22%20stroke-width%3D%224%22%20d%3D%22M24%2023h8m-8%208h12%22%2F%3E%3Ccircle%20cx%3D%2243%22%20cy%3D%2242%22%20r%3D%2213%22%20fill%3D%22%23D5F590%22%2F%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%2306463D%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%224%22%20d%3D%22m37%2042%204%204%208-9%22%2F%3E%3C%2Fsvg%3E">
+<style>
+:root{color-scheme:light dark;--paper:#f4f6f3;--card:#fff;--ink:#172e28;--sub:#415d54;--brand:#046653;--line:#d7e3dc;--soft:#e5f4ed;--accent:#d5f590;--dark:#06463d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",system-ui,sans-serif;overflow-wrap:anywhere;line-break:strict}
+.wrap{max-width:820px;margin:auto;padding-inline:clamp(16px,5vw,40px)}
+a{color:var(--brand);text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{ text-decoration-thickness:2px }
+a:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:4px}
+header,.brand,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
+header{justify-content:space-between;padding-block:20px}
+.brand{font-weight:800;font-size:1.25rem;gap:8px;letter-spacing:.02em}
+nav{gap:4px 16px}nav a,footer a{display:inline-flex;align-items:center;min-height:44px;font-size:.94rem;font-weight:600}
+nav a{text-decoration:none}nav a[aria-current]{color:var(--ink);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.5em}
+.hero{position:relative;isolation:isolate;border-radius:24px;background:linear-gradient(120deg,#06463d,#075c4e);color:white;padding:clamp(24px,5vw,40px);overflow:hidden}
+.hero p{max-width:32em;color:#edfaf3;line-height:1.7;margin-top:12px}.hero .eyebrow{font-size:.88rem;letter-spacing:.06em;color:var(--accent);font-weight:700;margin:0 0 8px}
+.hero svg{position:absolute;width:200px;right:-6px;bottom:-8px;z-index:-1}
+h1,h2,h3,p,ul{margin:0}
+h1{font-size:clamp(1.5rem,5.1vw,2rem);line-height:1.4;font-weight:750;letter-spacing:.005em;text-wrap:balance}
+h2{font-size:1.2rem;line-height:1.55;margin-bottom:12px}
+h3{font-size:1rem;line-height:1.6;margin:20px 0 8px}
+section{margin-top:32px;scroll-margin-top:1rem}
+p+p,.answer ul+p{margin-top:12px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.toc a{display:flex;align-items:center;gap:8px;padding:8px 14px;min-height:48px;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:.94rem;font-weight:650;text-decoration:none}
+.toc a:after{content:"↓";font-size:1rem;line-height:1;color:var(--brand)}
+.toc a:hover,summary:hover{background:var(--soft)}
+.faq,.panel{border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.panel{padding:clamp(20px,4vw,32px);margin-top:20px}
+.panel h2{margin-bottom:8px}
+details+details{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font-weight:600;line-height:1.6;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;border-radius:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;display:block;width:8px;height:8px;border:solid var(--brand);border-width:0 2px 2px 0;transform:rotate(45deg);margin-right:4px}
+details[open] summary{color:var(--brand)}
+details[open] summary:after{transform:rotate(-135deg)}
+.answer{padding:0 20px 20px}
+.answer ul{padding-left:1.4rem}.answer li+li{margin-top:12px}
+.contact{background:var(--soft);border:none;margin-top:32px}
+.mail{display:inline-flex;min-height:48px;align-items:center;margin-top:16px;padding:8px 16px;max-width:100%;background:var(--brand);color:var(--card);border-radius:12px;font-weight:700;text-decoration:none}
+.mail span{overflow-wrap:anywhere;min-width:0}
+.byline{color:var(--sub);font-size:.94rem;margin-top:12px}
+footer{padding:24px 0 36px;color:var(--sub);font-size:.875rem;line-height:1.6;justify-content:space-between;gap:4px 20px}
+footer a{font-size:.9rem}
+@media(min-width:680px){.hero{padding-right:200px}}
+@media(max-width:679px){.hero svg{display:none}}
+@media(max-width:560px){header{padding:16px 0;gap:4px}nav{width:100%}.toc a{font-size:.875rem;padding-inline:12px}section{margin-top:24px}summary{padding:16px}.answer{padding:0 16px 20px}}
+@media(prefers-color-scheme:dark){:root{--paper:#0d1715;--card:#162722;--ink:#f1f6f3;--sub:#b4ccbf;--brand:#85e5c2;--soft:#1c382f;--line:#385449}}
+@media print{nav,.toc,footer a,.hero svg{display:none}body,.panel,.hero{background:white;color:black}.hero p,.hero .eyebrow,.mail{color:black}details{break-inside:avoid}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header><div class="brand"><svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#06463D"/><path fill="white" d="M17 11h20l10 10v28H17Z"/><path fill="none" stroke="#06463D" stroke-linecap="round" stroke-width="4" d="M24 23h8m-8 8h12"/><circle cx="43" cy="42" r="13" fill="#D5F590"/><path fill="none" stroke="#06463D" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="m37 42 4 4 8-9"/></svg>請求まえ</div><nav aria-label="ご利用案内"><a href="../support/" aria-current="page">サポート</a><a href="../privacy/">プライバシー</a></nav></header>
+<main>
+<div class="hero"><p class="eyebrow">請求まえ　サポート</p><h1>使い方とよくある質問</h1><p>工事の登録から請求書の照合、購入の復元、機種変更まで。解決しないときはメールでお問い合わせください。</p><svg aria-hidden="true" viewBox="0 0 192 192"><circle cx="98" cy="106" r="80" fill="#0b6c59"/><g transform="rotate(-10 90 100)"><rect x="40" y="48" width="92" height="117" rx="10" fill="#3c8c77"/><rect x="51" y="36" width="92" height="117" rx="10" fill="#b5e0cb"/></g><rect x="56" y="28" width="92" height="119" rx="10" fill="#f3faf1"/><path d="M72 49h30M72 66h57M72 82h43M72 98h37" stroke="#146855" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="129" cy="124" r="33" fill="#d5f590"/><path d="m114 124 10 10 19-22" stroke="#06463d" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<ul class="toc" aria-label="目次"><li><a href="#projects">工事の記録</a></li><li><a href="#matching">請求書との照合</a></li><li><a href="#plan">料金・契約</a></li><li><a href="#data">通知・機種変更</a></li><li><a href="#contact">お問い合わせ</a></li></ul>
+<section id="projects"><h2>工事の記録</h2><div class="faq">
+<details><summary>毎月、同じ工事を記録するには</summary><div class="answer"><p>「工事を記録」で「過去の工事から入力」を開きます。物件名や号室、工事内容で検索でき、金額が違う候補は以前の作業日とともに表示されます。入力済みの取引先・物件・工事内容と一致する履歴が使えます。選び間違えた場合は、別の項目を編集する前に「元に戻す」を押してください。</p>
+<p>「工事台帳」の「一括登録」では、登録済みの取引先と今回の作業日を指定し、「過去の工事から選ぶ」で複数の工事を選べます。同じ作業日の重複候補は最初の選択から外れます。登録前に、物件、号室、金額と作業日を確認し、今回の注文番号や進み具合を入力してください。前回のメモ、承認、完了、請求済みの状態、写真やPDFはコピーされません。候補を選んだだけでは登録枠を使いません。</p></div></details>
+<details><summary>一括登録で、読み取った行数より選択件数が少なくなりました</summary><div class="answer"><p>同じ取引先で作業日・物件・号室・工事内容・金額が重なると、重複の候補を最初の選択から外します。当日の台帳にすでにある工事も確認します。物件名が空の行なども、必要な情報を入れてから選択してください。</p>
+<p>例えば、101号室・102号室・103号室・103号室の室内清掃が各18,000円で、最後の行だけが重複なら、選択は3件、合計は54,000円です。無料枠が3件残っていれば、そのまま登録できます。別の工事として正しく2回発注された場合は、内容を確認してから該当する行を選び直してください。登録前に選択件数と合計を原本と見比べてください。</p></div></details>
+<details><summary>工事が請求チェックに出てきません</summary><div class="answer"><p>「工事台帳」から該当する工事を開き、「取引先の承認済み」と「作業完了」を確認してください。作業日が対象日より後の工事と、すでに請求済みの工事は対象に含まれません。取引先の選択もご確認ください。</p></div></details></div></section>
+<section id="matching"><h2>請求書との照合</h2><div class="faq">
+<details><summary>写真から金額を正しく読み取れません</summary><div class="answer"><p>表の明細部分を正面から大きく撮影します。影や反射、折れ、手書き、ページをまたぐ明細は誤りの原因になります。原本と件数・金額を見比べ、誤りは取り込み後にその行をタップして修正できます。</p>
+<p>CSVを使えるときは、先頭行に「取引先」「物件名」「号室」「工事内容」「注文番号」「金額」を付けてください。金額は 18000 のように桁区切りのない整数がおすすめです。桁区切りを使うときは "18,000" のように半角の二重引用符で囲みます。</p>
+<h3>大きな照合CSVをもう一度読み込む場合</h3>
+<p>コピーしたテキストは20万文字までです。それより大きな一覧はCSVまたはTSVファイルを選んでください。先頭行に工事内容と金額の見出しがある表は、100万文字・5,000行（見出しを含む）まで読み込めます。極端に長い行や列の多い表は分けてください。照合に追加できるのは選択した取引先の明細1,000行まで、一括登録は1回200件までです。</p>
+<h3>取り込めない行がある場合</h3>
+<p>「読み取り対象外」を開き、そこに必要な工事が入っていないか確認します。複数の金額が並んで区切り方が分からない行や、マイナスの金額は自動で工事に変換できない場合があります。「読み取った原文を見る」で確かめ、足りない工事は「明細を手入力」で追加します。金額は正の整数円で入力し、値引きや消費税は元の請求書で別途確認してください。</p></div></details>
+<details><summary>宛先や小計の警告が表示されました</summary><div class="answer"><p>「読み取った原文を見る」で相手の名前と金額を確認します。宛先が違う場合は、いったん戻って対象の取引先や書類を選び直してください。金額が違うときは、読み取れなかった行、重複、値引き、税込・税抜の違いを原本で確認します。取り込むことを選んだ場合も、照合する前に各行の編集・追加・除外ができます。</p>
+<p>金額は書類に小計が1つだけある場合に確認します。複数ページの小計、他の取引先を含む集計、税込総額、消費税からは推測しません。警告が出ない場合でも、原本の宛先・行数・金額をご確認ください。</p></div></details>
+<details><summary>「請求済みの工事に類似」が出ました</summary><div class="answer"><p>以前に請求済みとした工事と情報が重なっています。取引先・物件・号室・工事内容・金額に加えて注文番号まで同じ場合、今回の請求書案に該当行がなくても、追加やまとめての請求済み処理を保留します。「台帳でこの工事を確認」から注文書や作業日を確認してください。今回の注文番号や以前の請求済みの状態に誤りがあれば、工事台帳で直し、請求チェックを新しく始めてください。過去の照合結果にはそのときの情報が残ります。</p>
+<p>明細を編集したり追加したりすると、直した内容でもう一度照合します。履歴を開き直したときに、以前は照合対象外とした明細と同じ注文が別の工事で請求済みになっていれば、確認事項に戻ることがあります。「修正案の明細」から行と注文番号を確かめ、必要に応じて修正してください。</p>
+<p>毎月の作業などで注文番号が空欄の場合、台帳同士の一致だけで上記の保留にはしません。明細と過去の工事が似ている場合は別途候補が出ることがあります。最終判断は以前に発行した請求書や取引先の発注内容を確認して行ってください。</p></div></details>
+<details><summary>追加工事以外の行も請求書に含まれています</summary><div class="answer"><p>「対応を確認」「台帳に該当なし」の候補では、通常工事と確認できた行を照合対象外にできます。金額は修正案の合計に残ります。「照合対象外」を開けば、もう一度照合に含められます。</p></div></details>
+<details><summary>修正案は請求先へ送られますか</summary><div class="answer"><p>送られません。修正案を元に、お使いの請求ソフトで明細を直して発行してください。発行後に「請求済みにする」を選びます。間違って変更したときは「工事台帳」の工事詳細で「未請求に戻す」を選べます。</p></div></details>
+<details><summary>どちらのCSVを選べばいいですか</summary><div class="answer"><ul><li><strong>照合CSV</strong> は変更内容を追うための比較表です。元の明細、修正案、未反映の工事が一緒に入ります。プレビュー上部で2つの合計と差額を見比べられます。明細をタップすると、出力する10列の内容を確認できます。金額の列をそのまま合計しないでください。「請求まえ」の照合CSVを再び読み込む際は、見出しを変更していなければ修正案の行だけを使います。</li><li><strong>転記用CSV</strong> は確認事項を解消した修正案を表計算ソフトなどへ転記するための表です。取引先・物件名・号室・工事内容・注文番号・金額の6列で、照合の対象から外して合計に残した行も含みます。値引きや税などを含む請求書全体を再現するものではありません。転記先の取込形式、列の順番、番号の先頭のゼロ、税込・税抜の区分をご確認ください。</li></ul>
+<p>小さい画面や大きい文字で共有時の注意が見えない場合は、照合レポートの右上にある「共有前の確認」を開いてください。</p>
+<p>「照合レポートを見る」でプレビューできます。PDFと2種類のCSVの共有にはプロが必要です。工事台帳そのもののCSVは設定から無料で書き出せます。</p></div></details></div></section>
+<section id="plan"><h2>料金・契約</h2><div class="faq">
+<details><summary>無料の登録枠はいつ戻りますか</summary><div class="answer"><p>毎月1日、日本時間の午前0時に更新します。アプリに登録した日で集計します。登録後の削除やバックアップの復元で当月の使用件数は減りません。上限に達しても保存済みの工事を編集・照合できます。</p></div></details>
+<details><summary>購入したのにプロになりません</summary><div class="answer"><p>購入したApple AccountでApp Storeにサインインしていることと、インターネット接続を確認します。「請求まえ」の設定から「購入を復元」を選びます。承認待ちの間は「状況を確認」で確認できます。承認された場合は、購入情報を確認でき次第プロに切り替わります。承認を待つ間にアプリを終了した場合は、次回の起動後に「前回の購入を確認」で状況を確認してください。Appleの案内を確認し、購入が成立せず手続きが終了したと分かった場合に限り「却下・取り消しの場合」から「終了を確認した」を選んでください。契約がないことを再確認すると購入ボタンに戻ります。この確認だけで新しい支払いは始まりません。購入状況を確認できないときは、重ねて購入せず契約管理画面をご覧ください。</p></div></details>
+<details><summary>別のiPhoneで購入した後、プランを確認したい</summary><div class="answer"><p>「請求まえ」に戻ると、App Storeの契約状況を確認します。「購入状況を確認中…」の表示が消えるまでお待ちください。プロに切り替わらないときは、同じApple Accountでサインインしているかを確かめ、設定から「購入を復元」を選びます。台帳や添付の引き継ぎには、元のiPhoneから書き出したバックアップが必要です。</p></div></details>
+<details><summary>「契約の確認に時間がかかっています」と出ました</summary><div class="answer"><p>月額が表示されても、App Storeで契約の有無を確認している間は購入できません。画面を閉じて、保存した工事の編集や照合を続けられます。確認中に結果が届くと、自動で反映されます。</p>
+<p>「契約状況を確認できませんでした」と出た場合は、通信環境を確認してからプラン画面で「再試行」を選びます。再試行で支払いは始まりません。すでに購入済みの場合は、同じApple Accountで「購入を復元」を選べます。</p></div></details>
+<details><summary>更新のお支払いに関する案内が出ました</summary><div class="answer"><p>ホームの「お支払い方法を確認」または「設定」のプランを開いてください。支払い猶予中は表示された期限（日本時間）までプロを利用できます。猶予がなく更新が保留中の場合も、保存済みの工事の閲覧・編集、照合やバックアップを続けられます。</p>
+<p>「App Storeで支払い方法を確認」からAppleの画面でお支払い方法を確認してください。手続き後はアプリに戻って「更新状況を確認」を選びます。有効な契約を確認できるとプロに戻ります。支払い方法やカード番号をこのアプリに入力する必要はありません。更新や解約の状態は「契約を管理・解約」から確認できます。</p></div></details>
+<details><summary>解約や契約の確認はできますか</summary><div class="answer"><p>アプリのホーム右上から「設定」→「サブスクリプションの管理」を開きます。iPhoneの「設定」→ 自分の名前 →「サブスクリプション」からも、<a href="https://support.apple.com/ja-jp/118428" rel="noreferrer">Appleの画面で解約</a>できます。「請求まえ プロ」を選び、更新日と契約状況を確かめてください。アプリを削除しても解約にはなりません。</p>
+<p>プロは1か月ごとの自動更新です。<a href="https://www.apple.com/legal/internet-services/itunes/jp/terms.html" rel="noreferrer">Appleの利用規約</a>にあるとおり、次の契約期間が始まる前の24時間以内に更新分が請求されます。継続しない場合は早めに解約してください。</p></div></details></div></section>
+<section id="data"><h2>通知・機種変更</h2><div class="faq">
+<details><summary>締め日より前に知らせてほしい</summary><div class="answer"><p>請求済みに変更した直後、または「設定」から「締め日の通知」を開きます。「毎月通知する」をオンにし、締め日、何日前に通知するか、時刻を選びます。次回の予定を見て保存します。通知を初めて利用する場合は通知の許可が必要です。</p>
+<p>通知日は当日・前日・3日前・1週間前から選べます。日本時間で、指定日がない月は月末を締め日として計算します。例えば毎月1日締めの前日は前月の最終日です。未請求の工事がない場合も通知します。通知に取引先名、金額、物件名は載りません。</p></div></details>
+<details><summary>別のiPhoneへ引き継ぐには</summary><div class="answer"><p>以前のiPhoneで「設定」から「データ管理とバックアップ」を開き、「バックアップを書き出す」で安全な場所に保存します。新しいiPhoneでは同じメニューの「バックアップから復元」を選びます。</p>
+<p>復元は現在の工事とチェック履歴を置き換えます。必要なデータは先に別のバックアップへ保存してください。書き出したJSONファイルには添付資料やメモが含まれ、ファイル自体にパスワード保護はありません。出力後のファイルは2GB、うち添付資料以外の記録部分は80MBが上限です。写真・PDFは元ファイルより大きくなる場合があるので、復元先にも十分な空きを確保してください。購入の復元は契約の引き継ぎに使います。工事データの引き継ぎにはバックアップが必要です。</p></div></details></div></section>
+<section id="contact" class="panel contact"><h2>お問い合わせ</h2>
+<p>問題が起きた画面、直前の操作、iOSとアプリのバージョン、エラー表示をお知らせください。実際の請求書、承認記録、バックアップ、取引先や個人の情報、Apple Accountのパスワードや認証コードは送らないでください。</p>
+<a class="mail" href="mailto:appprivacyteam41@gmail.com?subject=%E3%80%90%E8%AB%8B%E6%B1%82%E3%81%BE%E3%81%88%E3%80%91%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"><span>appprivacyteam41@gmail.com</span></a>
+<p class="byline">運営者　Ryuki Tani</p>
+</section>
+</main>
+<footer><a href="../privacy/">プライバシーポリシー</a><a href="#top">ページの先頭へ ↑</a><small>© 2026 Ryuki Tani</small></footer>
+</div>
+</body>
+</html>
